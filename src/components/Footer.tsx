@@ -3,7 +3,7 @@ export default function Header() {
     return (
     <>
         <footer>
-            <p>Footer content goes here</p>
+            <p>© 2024 My Portfolio</p>
         </footer>
     </>
   )
