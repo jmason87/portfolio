@@ -1,9 +1,11 @@
+import './Footer.css';
+
 export default function Header() {
   
     return (
     <>
         <footer>
-            <p>© 2024 My Portfolio</p>
+            <p className="footer-text">Last Updated: October 2025</p>
         </footer>
     </>
   )
