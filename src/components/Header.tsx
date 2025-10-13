@@ -1,29 +1,30 @@
 import { useLocation } from 'react-router-dom';
+import { FaHome, FaUser, FaFolderOpen, FaEnvelope } from 'react-icons/fa';
 import NavCard from './NavCard';
 import './Header.css';
 
 const navItems = [
 	{
 		to: '/',
-		image: 'https://via.placeholder.com/100?text=Home',
+		icon: <FaHome size={48} />,
 		title: 'Home',
 		description: 'Welcome to my portfolio.',
 	},
 	{
 		to: '/about',
-		image: 'https://via.placeholder.com/100?text=About',
+		icon: <FaUser size={48} />,
 		title: 'About',
 		description: 'Learn more about me.',
 	},
 	{
 		to: '/projects',
-		image: 'https://via.placeholder.com/100?text=Projects',
+		icon: <FaFolderOpen size={48} />,
 		title: 'Projects',
 		description: 'See my work.',
 	},
 	{
 		to: '/contact',
-		image: 'https://via.placeholder.com/100?text=Contact',
+		icon: <FaEnvelope size={48} />,
 		title: 'Contact',
 		description: 'Get in touch.',
 	},

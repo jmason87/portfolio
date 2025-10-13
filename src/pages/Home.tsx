@@ -1,28 +1,29 @@
+import { FaHome, FaUser, FaFolderOpen, FaEnvelope } from 'react-icons/fa';
 import NavCard from '../components/NavCard';
 import '../components/NavCard.css';
 
 const navItems = [
   {
     to: '/',
-    image: 'https://via.placeholder.com/100?text=Home',
+    icon: <FaHome size={64} />,
     title: 'Home',
     description: 'Welcome to my portfolio.'
   },
   {
     to: '/about',
-    image: 'https://via.placeholder.com/100?text=About',
+    icon: <FaUser size={64} />,
     title: 'About',
     description: 'Learn more about me.'
   },
   {
     to: '/projects',
-    image: 'https://via.placeholder.com/100?text=Projects',
+    icon: <FaFolderOpen size={64} />,
     title: 'Projects',
     description: 'See my work.'
   },
   {
     to: '/contact',
-    image: 'https://via.placeholder.com/100?text=Contact',
+    icon: <FaEnvelope size={64} />,
     title: 'Contact',
     description: 'Get in touch.'
   },
