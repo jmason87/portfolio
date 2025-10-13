@@ -1,8 +1,10 @@
 export default function Projects() {
   return (
-    <>
-      <h1>Projects Page</h1>
-      <p>This is the projects page.</p>
-    </>
-  )
+    <main className="page-main">
+      <div className="page-card projects-card">
+        <h1>Projects</h1>
+        <p>Coming soon.</p>
+      </div>
+    </main>
+  );
 }

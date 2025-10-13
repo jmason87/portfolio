@@ -1,8 +1,10 @@
 export default function About() {
   return (
-    <>
-      <h1>About Page</h1>
-      <p>This is the about page.</p>
-    </>
-  )
+    <main className="page-main">
+      <div className="page-card about-card">
+        <h1>About</h1>
+        <p>Coming soon.</p>
+      </div>
+    </main>
+  );
 }
