@@ -40,9 +40,10 @@ main {
 .home-intro-line {
   width: 80%;
   height: 2px;
-  background: linear-gradient(90deg, #646cff 0%, #e0e0e0 100%);
+  background: linear-gradient(90deg, #f59e0b 0%, #ef4444 50%, #ec4899 100%);
   margin: 0.5rem 0;
   border-radius: 2px;
+  box-shadow: 0 0 10px rgba(245, 158, 11, 0.5);
 }
 
 .nav-card-grid-large {
@@ -144,7 +145,7 @@ main {
   padding: 0.75rem;
   border-radius: 0.5rem;
   border: none;
-  background: #646cff;
+  background: #f59e0b;
   color: #fff;
   font-size: 1rem;
   cursor: pointer;
@@ -153,7 +154,7 @@ main {
 }
 
 .contact-form button:hover {
-  background: #4b4be7;
+  background: #ef4444;
 }
 
 .home-title {
